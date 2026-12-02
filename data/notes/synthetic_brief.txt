@@ -1,0 +1,8 @@
+This is a synthetic briefing note used by the ai-task-agent demo.
+It contains no real data about any person or company.
+
+Project: Aurora (synthetic example)
+Status: on track. Milestone 2 of 4 is complete.
+Next review: Friday. Owner: the demo team.
+Budget used so far: 40% of the synthetic allocation.
+Risks: none recorded in this synthetic note.

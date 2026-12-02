@@ -1,0 +1,47 @@
+{
+  "task": "Search for the capital of France and read the file notes/synthetic_brief.txt, then summarize both findings.",
+  "answer": "Here is what I found and did:\n- web_search: 'capital of France' -> Paris is the capital of France (synthetic mock result).\n- read_file: notes/synthetic_brief.txt:\nThis is a synthetic briefing note used by the ai-task-agent demo.\nIt contains no real data about any person or company.\n\nProject: Aurora (synthetic example)\nStatus: on track. Milestone 2 of 4 is complete.\nNext review: Friday. Owner: the demo team.\nBudget used so far: 40% of the synthetic allocation.\nRisks: none recorded in this synthetic note.\n",
+  "completed": true,
+  "error": null,
+  "steps_used": 2,
+  "tools_called": [
+    "web_search",
+    "read_file"
+  ],
+  "steps": [
+    {
+      "kind": "think",
+      "content": "Plan: 2 tool call(s) \u2014 web_search, read_file."
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks for the capital of France.",
+      "tool": "web_search",
+      "args": {
+        "query": "capital of France"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "web_search: 'capital of France' -> Paris is the capital of France (synthetic mock result).",
+      "tool": "web_search"
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to read file 'notes/synthetic_brief.txt'.",
+      "tool": "read_file",
+      "args": {
+        "path": "notes/synthetic_brief.txt"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "read_file: notes/synthetic_brief.txt:\nThis is a synthetic briefing note used by the ai-task-agent demo.\nIt contains no real data about any person or company.\n\nProject: Aurora (synthetic example)\nStatus: on track. Milestone 2 of 4 is complete.\nNext review: Friday. Owner: the demo team.\nBudget used so far: 40% of the synthetic allocation.\nRisks: none recorded in this synthetic note.\n",
+      "tool": "read_file"
+    },
+    {
+      "kind": "finish",
+      "content": "Here is what I found and did:\n- web_search: 'capital of France' -> Paris is the capital of France (synthetic mock result).\n- read_file: notes/synthetic_brief.txt:\nThis is a synthetic briefing note used by the ai-task-agent demo.\nIt contains no real data about any person or company.\n\nProject: Aurora (synthetic example)\nStatus: on track. Milestone 2 of 4 is complete.\nNext review: Friday. Owner: the demo team.\nBudget used so far: 40% of the synthetic allocation.\nRisks: none recorded in this synthetic note.\n"
+    }
+  ]
+}

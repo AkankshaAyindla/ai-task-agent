@@ -1,0 +1,87 @@
+{
+  "task": "Plan my day: add three todos (review report, email team, prepare slides), list them, and calculate 45 * 3.",
+  "answer": "Here is what I found and did:\n- todo_add: added todo #1: 'review report'\n- todo_add: added todo #2: 'email team'\n- todo_add: added todo #3: 'prepare slides'\n- todo_list:\n1. [ ] review report\n2. [ ] email team\n3. [ ] prepare slides\n- calculator: 45 * 3 = 135.0",
+  "completed": true,
+  "error": null,
+  "steps_used": 5,
+  "tools_called": [
+    "todo_add",
+    "todo_add",
+    "todo_add",
+    "todo_list",
+    "calculator"
+  ],
+  "steps": [
+    {
+      "kind": "think",
+      "content": "Plan: 5 tool call(s) \u2014 todo_add, todo_add, todo_add, todo_list, calculator."
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to add a todo: 'review report'.",
+      "tool": "todo_add",
+      "args": {
+        "item": "review report"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "todo_add: added todo #1: 'review report'",
+      "tool": "todo_add"
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to add a todo: 'email team'.",
+      "tool": "todo_add",
+      "args": {
+        "item": "email team"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "todo_add: added todo #2: 'email team'",
+      "tool": "todo_add"
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to add a todo: 'prepare slides'.",
+      "tool": "todo_add",
+      "args": {
+        "item": "prepare slides"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "todo_add: added todo #3: 'prepare slides'",
+      "tool": "todo_add"
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to list the todos.",
+      "tool": "todo_list",
+      "args": {}
+    },
+    {
+      "kind": "observation",
+      "content": "todo_list:\n1. [ ] review report\n2. [ ] email team\n3. [ ] prepare slides",
+      "tool": "todo_list"
+    },
+    {
+      "kind": "tool_call",
+      "content": "Task asks to calculate '45 * 3'.",
+      "tool": "calculator",
+      "args": {
+        "expression": "45 * 3"
+      }
+    },
+    {
+      "kind": "observation",
+      "content": "calculator: 45 * 3 = 135.0",
+      "tool": "calculator"
+    },
+    {
+      "kind": "finish",
+      "content": "Here is what I found and did:\n- todo_add: added todo #1: 'review report'\n- todo_add: added todo #2: 'email team'\n- todo_add: added todo #3: 'prepare slides'\n- todo_list:\n1. [ ] review report\n2. [ ] email team\n3. [ ] prepare slides\n- calculator: 45 * 3 = 135.0"
+    }
+  ]
+}
